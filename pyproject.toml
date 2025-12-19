@@ -1,0 +1,16 @@
+[project]
+name = "translation-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=4.4.1",
+    "google-generativeai>=0.8.6",
+    "jiwer>=4.0.0",
+    "litellm>=1.80.10",
+    "nltk>=3.9.2",
+    "rouge-score>=0.1.2",
+    "sacrebleu>=2.5.1",
+    "unbabel-comet>=2.2.7",
+]
